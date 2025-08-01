@@ -1,0 +1,24 @@
+{
+  "verbose": true,
+  "ignore": ["node_modules/*", "uploads/*", ".git/*"],
+  "watch": [
+    "server.js",
+    "models/*",
+    "routes/*",
+    "controllers/*",
+    "middleware/*",
+    "services/*",
+    "utils/*",
+    "config/*"
+  ],
+  "ext": "js,json,env",
+  "delay": "500",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "execMap": {
+    "js": "node --experimental-specifier-resolution=node"
+  },
+  "colours": true,
+  "restartable": "rs"
+} 
